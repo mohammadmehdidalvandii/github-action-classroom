@@ -1,0 +1,30 @@
+
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    name: My First Job
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Show Python Version
+        run: python --version
+
+      - name: Show Repository Files
+        run: ls -la
+
+      - name: Welcome
+        run: echo "Hello GitHub Actions!"
