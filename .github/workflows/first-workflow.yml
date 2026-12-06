@@ -5,7 +5,7 @@ on:
   push:
     branches:
       - main
-
+  workflow_dispatch:  
 jobs:
   first-job:
     name: My First Job
