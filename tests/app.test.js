@@ -7,8 +7,7 @@ describe("Express API Tests", () => {
 
     expect(response.statusCode).toBe(200);
     expect(response.body).toEqual({
-      message: "Welcome to Express Backend!",
-    });
+      message: "Wrong Message",    });
   });
 
   test("GET /health should return healthy status", async () => {
